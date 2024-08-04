@@ -1,4 +1,3 @@
-# Frequently Asked Questions (FAQ)
 ## How do you turn a player into a zombie?
 When a human player dies, they automatically join the zombie team. This transformation is permanent for the duration of the game.
 ## Does the plugin support the Nether and the End?
